@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Lovelycraft Piston Trap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- Mobile Controls -->
+        <div class="mobile-controls">
+            <button class="control-btn left-btn" id="leftBtn">◀</button>
+            <button class="control-btn jump-btn" id="jumpBtn">▲ JUMP</button>
+            <button class="control-btn right-btn" id="rightBtn">▶</button>
+        </div>
+        
+        <!-- Game Info -->
+        <div class="game-info">
+            <button class="menu-btn" id="menuBtn">☰ MENU</button>
+        </div>
+        
+        <!-- Menu Modal -->
+        <div class="modal" id="menuModal">
+            <div class="modal-content">
+                <h2>LOVELYCRAFT PISTON TRAP</h2>
+                <p><strong>HOW TO PLAY:</strong></p>
+                <ul>
+                    <li>Use LEFT/RIGHT buttons to move</li>
+                    <li>Tap JUMP button to jump</li>
+                    <li>Avoid gold pistons and red traps</li>
+                    <li>Reach the green goal area</li>
+                </ul>
+                <p><strong>CONTROLS:</strong></p>
+                <ul>
+                    <li>R - Restart Level</li>
+                    <li>N - Next Level</li>
+                </ul>
+                <button class="close-btn" onclick="document.getElementById('menuModal').style.display='none'">CLOSE</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
